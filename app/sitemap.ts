@@ -8,6 +8,8 @@ const routes = [
   "/certifications",
   "/publications",
   "/applications",
+  "/applications/flashcards",
+  "/applications/flashcards/privacy",
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
