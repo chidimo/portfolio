@@ -15,7 +15,7 @@ export const flashcardsPlayUrl =
 export const applications: AppInfo[] = [
   {
     name: "Mobile Flashcards",
-    // webUrl: "https://flashcards.chidiorji.com/",
+    webUrl: "https://flashcards.chidiorji.com/",
     playStoreUrl:
       "https://play.google.com/store/apps/details?id=com.chidimo.mobileflashcards&hl=en_US",
     detailsHref: "/applications/flashcards",
