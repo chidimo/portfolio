@@ -48,6 +48,73 @@
   --accent-ink: 22 21 19;
 }
 
+/*
+ * Mobile Flashcards pages: the app's own violet-on-near-black palette.
+ * Scoped to pages whose layout renders `[data-theme="flashcards"]`, and set
+ * on <body> so the header and footer match. Dark is the default; light
+ * follows the OS or the viewer's explicit choice.
+ */
+body:has([data-theme="flashcards"]) {
+  color-scheme: dark;
+  --paper: 11 9 20;
+  --card: 16 14 29;
+  --raised: 27 24 48;
+  --ink: 241 237 255;
+  --muted: 169 163 201;
+  --faint: 150 144 184;
+  --rule: 44 40 72;
+  --accent: 154 127 255;
+  --accent-ink: 11 9 20;
+  --success: 52 211 153;
+  --danger: 248 113 113;
+}
+
+@media (prefers-color-scheme: light) {
+  html:not(.theme-dark) body:has([data-theme="flashcards"]) {
+    color-scheme: light;
+    --paper: 247 246 252;
+    --card: 255 255 255;
+    --raised: 241 237 255;
+    --ink: 23 20 43;
+    --muted: 107 103 133;
+    --faint: 107 103 133;
+    --rule: 231 228 243;
+    --accent: 106 69 245;
+    --accent-ink: 255 255 255;
+    --success: 4 120 87;
+    --danger: 220 38 38;
+  }
+}
+
+html.theme-light body:has([data-theme="flashcards"]) {
+  color-scheme: light;
+  --paper: 247 246 252;
+  --card: 255 255 255;
+  --raised: 241 237 255;
+  --ink: 23 20 43;
+  --muted: 107 103 133;
+  --faint: 107 103 133;
+  --rule: 231 228 243;
+  --accent: 106 69 245;
+  --accent-ink: 255 255 255;
+  --success: 4 120 87;
+  --danger: 220 38 38;
+}
+
+[data-theme="flashcards"] .clip {
+  border-radius: 16px;
+}
+[data-theme="flashcards"] .btn {
+  border-radius: 10px;
+}
+[data-theme="flashcards"] .btn:focus-visible,
+[data-theme="flashcards"] a:focus-visible,
+[data-theme="flashcards"] textarea:focus-visible,
+[data-theme="flashcards"] [role="tab"]:focus-visible {
+  outline: 2px solid rgb(var(--accent));
+  outline-offset: 2px;
+}
+
 @layer base {
   html {
     -webkit-text-size-adjust: 100%;

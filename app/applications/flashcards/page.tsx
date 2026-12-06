@@ -55,6 +55,18 @@ export default function FlashcardsPage() {
         ))}
       </ul>
 
+      <h2 className="mt-12 font-serif text-2xl font-bold">
+        Make a deck from what you read
+      </h2>
+      <p className="mt-4 text-muted">
+        Copy a ready-made prompt, paste it into your AI chat with the page you
+        just read, and send the deck it gives you to your phone through your
+        own Google Drive.
+      </p>
+      <Link href="/applications/flashcards/make" className="btn btn-fill mt-5">
+        Make a deck from a page you read
+      </Link>
+
       <h2 className="mt-12 font-serif text-2xl font-bold">Screenshots</h2>
       <ul className="mt-5 flex gap-4">
         {shots.map((s) => (
