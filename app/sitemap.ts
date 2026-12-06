@@ -8,7 +8,6 @@ const routes = [
   "/certifications",
   "/publications",
   "/applications",
-  "/applications/flashcards",
   "/applications/flashcards/privacy",
 ];
 

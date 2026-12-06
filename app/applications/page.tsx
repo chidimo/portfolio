@@ -35,13 +35,6 @@ export default function ApplicationsPage() {
             <li key={app.name} className="clip flex flex-col gap-4">
               <SectionHeader title={app.name} description={app.description} />
               <div className="mt-auto border-t border-rule pt-4">
-                {app.detailsHref ? (
-                  <p className="mb-3">
-                    <Link href={app.detailsHref} className="more">
-                      About this app →
-                    </Link>
-                  </p>
-                ) : null}
                 {links.length ? (
                   <ul className="flex flex-wrap gap-x-5 gap-y-1.5">
                     {links.map((link) => (

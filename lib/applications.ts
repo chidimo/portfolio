@@ -4,13 +4,8 @@ export type AppInfo = {
   playStoreUrl?: string;
   vsCode?: string;
   openVsx?: string;
-  /** Internal page about the app, linked from the applications list. */
-  detailsHref?: string;
   description: string;
 };
-
-export const flashcardsPlayUrl =
-  "https://play.google.com/store/apps/details?id=com.chidimo.mobileflashcards";
 
 export const applications: AppInfo[] = [
   {
@@ -18,7 +13,6 @@ export const applications: AppInfo[] = [
     webUrl: "https://flashcards.chidiorji.com/",
     playStoreUrl:
       "https://play.google.com/store/apps/details?id=com.chidimo.mobileflashcards&hl=en_US",
-    detailsHref: "/applications/flashcards",
     description:
       "Create and study flashcards on the go with spaced repetition.",
   },

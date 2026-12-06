@@ -39,8 +39,8 @@ export default function FlashcardsPrivacyPage() {
         intro={
           <>
             Effective {effectiveDate}. Last updated {lastUpdated}. Back to{" "}
-            <Link href="/applications/flashcards" className="a-link">
-              Mobile Flashcards
+            <Link href="/applications" className="a-link">
+              Applications
             </Link>
             .
           </>
