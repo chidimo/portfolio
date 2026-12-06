@@ -101,37 +101,6 @@ export default function FlashcardsPrivacyPage() {
         </List>
       </Section>
 
-      <Section title="Web deck maker">
-        <p>
-          The{" "}
-          <Link href="/applications/flashcards/make" className="a-link">
-            deck maker page
-          </Link>{" "}
-          on this website can send a deck you paste into your own Google Drive.
-        </p>
-        <List>
-          <li>
-            Signing in with Google happens in your browser. The access token is
-            kept in memory only, is never stored, and is discarded when you
-            close or reload the page or choose &ldquo;Disconnect Google&rdquo;.
-          </li>
-          <li>
-            The deck goes from your browser straight to the app&rsquo;s hidden
-            folder in your own Drive, using the same minimum permission as the
-            app (<code>drive.appdata</code>).
-          </li>
-          <li>
-            Nothing is sent to the developer. The text you paste is checked
-            in your browser and never leaves it, except as the deck file saved
-            to your own Drive when you press &ldquo;Send to my app&rdquo;.
-          </li>
-          <li>
-            This page sets no cookies, stores nothing in your browser and uses
-            no analytics.
-          </li>
-        </List>
-      </Section>
-
       <Section title="Google API Services User Data Policy">
         <p>
           Mobile Flashcards&rsquo; use and transfer to any other app of

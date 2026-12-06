@@ -21,10 +21,6 @@ module.exports = {
         rule: "rgb(var(--rule) / <alpha-value>)",
         accent: "rgb(var(--accent) / <alpha-value>)",
         "accent-ink": "rgb(var(--accent-ink) / <alpha-value>)",
-        // Only defined on the Mobile Flashcards pages (see index.css).
-        raised: "rgb(var(--raised) / <alpha-value>)",
-        success: "rgb(var(--success) / <alpha-value>)",
-        danger: "rgb(var(--danger) / <alpha-value>)",
       },
       fontFamily: {
         serif: [

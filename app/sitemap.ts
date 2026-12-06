@@ -9,7 +9,6 @@ const routes = [
   "/publications",
   "/applications",
   "/applications/flashcards",
-  "/applications/flashcards/make",
   "/applications/flashcards/privacy",
 ];
 

@@ -6,8 +6,7 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint",
-    "test": "node --experimental-strip-types --test lib/flashcards/deck.test.mjs"
+    "lint": "next lint"
   },
   "dependencies": {
     "@headlessui/react": "^1.6.4",
