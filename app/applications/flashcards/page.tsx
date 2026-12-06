@@ -20,14 +20,9 @@ const features = [
 ];
 
 const shots = [
-  { file: "01-home", alt: "Deck list" },
-  { file: "06-deck-cards", alt: "Cards in a deck" },
-  { file: "08-quiz-question", alt: "A quiz question" },
-  { file: "10-quiz-result", alt: "Quiz result" },
-  { file: "11-scores", alt: "Scoreboard for a deck" },
+  { theme: "light", file: "01-home", alt: "Deck list (light theme)" },
+  { theme: "dark", file: "08-quiz-question", alt: "A quiz question (dark theme)" },
 ];
-
-const themes = ["light", "dark"] as const;
 
 export default function FlashcardsPage() {
   return (
@@ -61,25 +56,20 @@ export default function FlashcardsPage() {
       </ul>
 
       <h2 className="mt-12 font-serif text-2xl font-bold">Screenshots</h2>
-      {themes.map((theme) => (
-        <div key={theme} className="mt-5">
-          <p className="label mb-3">{theme}</p>
-          <ul className="-mx-5 flex gap-3 overflow-x-auto px-5 pb-2 sm:mx-0 sm:px-0">
-            {shots.map((s) => (
-              <li key={s.file} className="shrink-0">
-                <img
-                  src={`/images/flashcards/${theme}/${s.file}.jpg`}
-                  alt={`${s.alt} (${theme} theme)`}
-                  width={540}
-                  height={1200}
-                  loading="lazy"
-                  className="h-72 w-auto border border-rule"
-                />
-              </li>
-            ))}
-          </ul>
-        </div>
-      ))}
+      <ul className="mt-5 flex gap-4">
+        {shots.map((s) => (
+          <li key={s.file} className="min-w-0 flex-1">
+            <img
+              src={`/images/flashcards/${s.theme}/${s.file}.jpg`}
+              alt={s.alt}
+              width={540}
+              height={1200}
+              loading="lazy"
+              className="h-auto w-full border border-rule"
+            />
+          </li>
+        ))}
+      </ul>
 
       <h2 className="mt-12 font-serif text-2xl font-bold">Your data</h2>
       <p className="mt-4 text-muted">
