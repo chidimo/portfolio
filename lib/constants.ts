@@ -2,12 +2,11 @@ import type { Metadata } from "next";
 import { LearningPlatform, TechnologyStack } from "types";
 
 export const siteUrl = "https://chidiorji.com";
-export const twitterHandle = "@chidiorji";
 
 /** localStorage key holding the viewer's chosen theme ("light" | "dark"). */
 export const THEME_STORAGE_KEY = "chidi-website";
 
-export const siteDescription =
+const siteDescription =
   "Chidi Orji — software engineer with an MSc in Artificial Intelligence, building production machine learning systems and the applications around them.";
 
 export const myEmail = "orjichidi95@gmail.com";
@@ -18,7 +17,7 @@ export const platformReadableNames = {
   [LearningPlatform.udacity]: "Udacity",
 };
 
-export const stackReadableNames = {
+const stackReadableNames = {
   [TechnologyStack.reactNative]: "React Native",
   [TechnologyStack.redux]: "Redux",
   [TechnologyStack.javascript]: "JavaScript",
@@ -109,13 +108,6 @@ export const getMetadata = ({
       siteName: "Chidi Orji",
       locale: "en_GB",
       url,
-      title: fullTitle,
-      description: desc,
-    },
-    twitter: {
-      card: "summary_large_image",
-      site: twitterHandle,
-      creator: twitterHandle,
       title: fullTitle,
       description: desc,
     },
