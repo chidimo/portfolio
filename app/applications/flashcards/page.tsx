@@ -58,7 +58,7 @@ export default function FlashcardsPage() {
       <h2 className="mt-12 font-serif text-2xl font-bold">Screenshots</h2>
       <ul className="mt-5 flex gap-4">
         {shots.map((s) => (
-          <li key={s.file} className="min-w-0 flex-1">
+          <li key={s.file} className="w-36 sm:w-44">
             <img
               src={`/images/flashcards/${s.theme}/${s.file}.jpg`}
               alt={s.alt}
