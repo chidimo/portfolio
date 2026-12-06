@@ -85,7 +85,7 @@ export interface Social {
   url: string;
 }
 
-export enum BadgeColor {
+enum BadgeColor {
   gray = "gray",
   red = "red",
   blue = "blue",
@@ -103,4 +103,4 @@ export enum BadgeColor {
   solidjsblue = "solidjsblue",
   tailwindcssblue = "tailwindcssblue",
 }
-export type TBadgeColor = keyof typeof BadgeColor;
+type TBadgeColor = keyof typeof BadgeColor;
